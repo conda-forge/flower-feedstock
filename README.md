@@ -1,7 +1,7 @@
 About flower-feedstock
 ======================
 
-Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/update-2.2.0-v1-feedstock/blob/main/LICENSE.txt)
+Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/flower-feedstock/blob/main/LICENSE.txt)
 
 Home: https://github.com/mher/flower
 
@@ -23,8 +23,8 @@ Current build status
 <table><tr>
     <td>All platforms:</td>
     <td>
-      <a href="https://github.com/conda-forge/update-2.2.0-v1-feedstock/actions/workflows/conda-build.yml">
-        <img src="https://github.com/conda-forge/update-2.2.0-v1-feedstock/actions/workflows/conda-build.yml/badge.svg?event=push&branch=main">
+      <a href="https://github.com/conda-forge/flower-feedstock/actions/workflows/conda-build.yml">
+        <img src="https://github.com/conda-forge/flower-feedstock/actions/workflows/conda-build.yml/badge.svg?event=push&branch=main">
       </a>
     </td>
   </tr>
@@ -194,6 +194,7 @@ In order to produce a uniquely identifiable distribution:
 Feedstock Maintainers
 =====================
 
+* [@killua156](https://github.com/killua156/)
 * [@kwilcox](https://github.com/kwilcox/)
 * [@thebestnom](https://github.com/thebestnom/)
 
